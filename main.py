@@ -10,7 +10,7 @@ import threading
 import pytz
 
 # ========== НАСТРОЙКИ БОТА ==========
-TOKEN = '7790369780:AAF5gOlS-axJfvZtmoToS6kgHtCvYgQGntw'
+TOKEN = '7725226761:AAHVcFr2UyvG0UydKafJjE0QG5HgDhH8ZDc'
 TIMEZONE_MOSCOW = pytz.timezone('Europe/Moscow')
 SEND_TIME = "12:00"
 # =====================================
